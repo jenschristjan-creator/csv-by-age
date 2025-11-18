@@ -1,4 +1,4 @@
-##README - CSV Age Filter Tool
+**README - CSV Age Filter Tool**
 
 This program processes a CSV file containing rows in the format:
 
@@ -21,7 +21,7 @@ How it works internally:
 
 
 
-##USAGE
+**USAGE**
 
 
 Syntax:
