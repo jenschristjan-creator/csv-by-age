@@ -1,6 +1,4 @@
-===============================
- README - CSV Age Filter Tool
-===============================
+##README - CSV Age Filter Tool
 
 This program processes a CSV file containing rows in the format:
 
@@ -22,9 +20,9 @@ How it works internally:
 - Lines with missing or invalid data produce an error message
 
 
-===============================
- USAGE
-===============================
+
+##USAGE
+
 
 Syntax:
     program max-age [input-file] [output-file]
